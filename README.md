@@ -1,3 +1,15 @@
+## 🚀 Live Demo
+
+**React Code Playground:**  
+https://code-playground-czkz.onrender.com
+
+## 💻 Features
+- React + TypeScript
+- Monaco Code Editor
+- Live Code Preview
+- JavaScript Execution
+- Console Output
+- Markdown Editor
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
